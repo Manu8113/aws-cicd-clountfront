@@ -1,0 +1,17 @@
+version: 0.2
+
+phases:
+  install:
+    commands:
+      - echo Installing dependencies
+
+  build:
+    commands:
+      - echo Building application
+      - mkdir -p output
+      - cp index.html output/
+
+artifacts:
+  base-directory: output
+  files:
+    - '*/'
